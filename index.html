@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>The Arcana — Tarot</title>
+<meta name="description" content="A Hermetic tarot reader — all 78 authentic Rider-Waite-Smith cards, single draws and three-card spreads.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="wrap">
+  <div class="title">The Arcana</div>
+  <div class="glyph">&#10022;</div>
+
+  <div class="modes">
+    <div class="mode active" id="mSingle">Single Card</div>
+    <div class="mode" id="mSpread">Three-Card Spread</div>
+  </div>
+
+  <!-- SINGLE -->
+  <div class="single-view" id="singleView">
+    <div class="stage">
+      <div class="card" id="card">
+        <div class="face back"><div class="ring"><span class="star">&#10022;</span></div><div class="lbl">Arcana</div></div>
+        <div class="face front"><span class="rev-tag" id="revTag" style="display:none">Reversed</span><img id="cardImg" src="" alt="card"></div>
+      </div>
+    </div>
+    <div class="info" id="info">
+      <div class="card-name" id="cName"></div>
+      <div class="card-arcana" id="cArcana"></div>
+      <div class="kw" id="cKw"></div>
+      <div class="meaning"><span class="pos" id="cPos"></span><span id="cMeaning"></span></div>
+    </div>
+  </div>
+
+  <!-- SPREAD -->
+  <div class="spread" id="spreadView">
+    <div class="spread-row" id="spreadRow"></div>
+    <div class="readings" id="readings"></div>
+  </div>
+
+  <button class="draw-btn pulse" id="drawBtn">Draw</button>
+
+  <div class="opts">
+    <span>Allow reversals</span>
+    <div class="toggle" id="revToggle"></div>
+  </div>
+
+  <div class="counter" id="counter"></div>
+  <div class="hint" id="hint">the deck awaits</div>
+  <div class="footer">As above, so below</div>
+</div>
+
+<script src="deck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
